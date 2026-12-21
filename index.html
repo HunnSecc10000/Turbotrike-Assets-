@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurboStrike Assets</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#0b1020;color:#eef2ff}
+*{box-sizing:border-box}body{margin:0;padding:32px 18px;background:radial-gradient(ellipse at top,#1c2b4d,#0b1020 60%);min-height:100vh}
+main{max-width:900px;margin:auto}.tag{color:#7dd3fc;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:700}
+h1{font-size:clamp(2rem,7vw,3.6rem);margin:.35rem 0}.sub{color:#aab7d2;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:28px}
+.card{background:#141d32;border:1px solid #2b3a58;border-radius:16px;padding:18px}
+.card h2{font-size:1.05rem;margin:0 0 8px}.meta{font-size:.85rem;color:#9eacc8;margin-bottom:16px}
+a{color:#7dd3fc;text-decoration:none;font-weight:650}a:hover{text-decoration:underline}
+.actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px}.pill{display:inline-block;border:1px solid #3b527a;border-radius:999px;padding:10px 14px}
+footer{margin-top:36px;color:#8290ad;font-size:.85rem}
+</style>
+</head>
+<body><main>
+<div class="tag">HunnSecc · Game Asset Library</div>
+<h1>TurboStrike Assets</h1>
+<p class="sub">Public asset directory for TurboStrike. Choose a vehicle model to open its hosted GLB file. Use the JSON manifest to retrieve the current asset paths programmatically.</p>
+<div class="grid" id="vehicles"></div>
+<div class="actions"><a class="pill" href="./TurboStrike%20Assets/manifest.json">Asset manifest (JSON)</a><a class="pill" href="https://github.com/HunnSecc10000/Turbotrike-Assets-">View GitHub repository</a></div>
+<footer>Hosted with GitHub Pages · Keep filenames and capitalization unchanged when referencing assets.</footer>
+</main>
+<script>
+const names=["car10","car2","car3","car4","car5","car6","car8","car9","carcar","lambocar"];
+const root="./TurboStrike%20Assets/";
+document.getElementById("vehicles").innerHTML=names.map(name=>'<section class="card"><h2>'+name+'</h2><div class="meta">3D vehicle model · GLB</div><a href="'+root+name+'.glb">Open / download model →</a></section>').join("");
+</script>
+</body></html>
