@@ -1,0 +1,68 @@
+{
+  "project": "TurboStrike",
+  "base_url": "https://hunnsecc10000.github.io/Turbotrike-Assets-/",
+  "assets": {
+    "vehicles": [
+      {
+        "id": "car10",
+        "file": "car10.glb",
+        "url": "TurboStrike%20Assets/car10.glb",
+        "format": "glb"
+      },
+      {
+        "id": "car2",
+        "file": "car2.glb",
+        "url": "TurboStrike%20Assets/car2.glb",
+        "format": "glb"
+      },
+      {
+        "id": "car3",
+        "file": "car3.glb",
+        "url": "TurboStrike%20Assets/car3.glb",
+        "format": "glb"
+      },
+      {
+        "id": "car4",
+        "file": "car4.glb",
+        "url": "TurboStrike%20Assets/car4.glb",
+        "format": "glb"
+      },
+      {
+        "id": "car5",
+        "file": "car5.glb",
+        "url": "TurboStrike%20Assets/car5.glb",
+        "format": "glb"
+      },
+      {
+        "id": "car6",
+        "file": "car6.glb",
+        "url": "TurboStrike%20Assets/car6.glb",
+        "format": "glb"
+      },
+      {
+        "id": "car8",
+        "file": "car8.glb",
+        "url": "TurboStrike%20Assets/car8.glb",
+        "format": "glb"
+      },
+      {
+        "id": "car9",
+        "file": "car9.glb",
+        "url": "TurboStrike%20Assets/car9.glb",
+        "format": "glb"
+      },
+      {
+        "id": "carcar",
+        "file": "carcar.glb",
+        "url": "TurboStrike%20Assets/carcar.glb",
+        "format": "glb"
+      },
+      {
+        "id": "lambocar",
+        "file": "lambocar.glb",
+        "url": "TurboStrike%20Assets/lambocar.glb",
+        "format": "glb"
+      }
+    ]
+  }
+}
