@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "game": "TurboStrike",
-  "base_url": "https://hunnsecc10000.github.io/Turbotrike-Assets-",
+  "base_url": "https://raw.githubusercontent.com/HunnSecc10000/Turbotrike-Assets-/main",
   "assets": {
     "cars": [
       "TurboStrike%20Assets/car10.glb",
