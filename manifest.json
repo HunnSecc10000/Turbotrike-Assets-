@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "game": "TurboStrike",
+  "base_url": "https://hunnsecc10000.github.io/Turbotrike-Assets-",
+  "assets": {
+    "cars": [
+      "TurboStrike%20Assets/car10.glb",
+      "TurboStrike%20Assets/car2.glb",
+      "TurboStrike%20Assets/car3.glb",
+      "TurboStrike%20Assets/car4.glb",
+      "TurboStrike%20Assets/car5.glb",
+      "TurboStrike%20Assets/car6.glb",
+      "TurboStrike%20Assets/car8.glb",
+      "TurboStrike%20Assets/car9.glb",
+      "TurboStrike%20Assets/carcar.glb",
+      "TurboStrike%20Assets/lambocar.glb"
+    ],
+    "footballs": [
+      "footballs/american_football.glb",
+      "footballs/golden_ball.glb",
+      "footballs/scifi_ball.glb",
+      "footballs/turbostrike_ball.glb"
+    ],
+    "goal_explosions": [
+      "Goal%20Explosion/explosion_blue.glb",
+      "Goal%20Explosion/explosion_green.glb",
+      "Goal%20Explosion/explosion_mint.glb",
+      "Goal%20Explosion/explosion_pink.glb",
+      "Goal%20Explosion/explosion_purple.glb"
+    ]
+  }
+}
